@@ -1,0 +1,2 @@
+1;118240567;Ibel Terán;ibel.teran@estudiante.com;S-101;Salón de Estudio 1;8;12/08/2026;10:00 a.m.;false
+2;207890345;María González;maria.gonzalez@estudiante.com;S-202;Salón de Estudio 2;12;12/08/2026;2:00 p.m.;true

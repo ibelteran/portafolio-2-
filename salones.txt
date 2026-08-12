@@ -1,0 +1,2 @@
+S-101;Salón de Estudio 1;8;true
+S-202;Salón de Estudio 2;12;false
